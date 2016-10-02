@@ -1,5 +1,3 @@
-# Config
-
 The configuration settings for Sketchpad are stored in `config/sketchpad.php`.
 
 Generally, you can leave them alone, but you may:
