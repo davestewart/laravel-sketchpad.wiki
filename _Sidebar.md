@@ -2,5 +2,6 @@
 - [Installation](Installation)
 - [Usage](Usage)
 - [Editing](Editing)
+- [Features](Features)
 - [Settings](Settings)
 - [Reloading](Reloading)
