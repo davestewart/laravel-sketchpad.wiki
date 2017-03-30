@@ -1,6 +1,6 @@
 Sketchpad provides a variety of features and functionality to make developing new functionality easier.
 
-![image](https://cloud.githubusercontent.com/assets/132681/24507711/23caa2ae-1559-11e7-8823-4ecc3c03cfb4.png)
+![type casting](https://cloud.githubusercontent.com/assets/132681/24507925/cfd8ac76-1559-11e7-9744-d9a5bd5a9da5.png)
 
 Features include:
 
