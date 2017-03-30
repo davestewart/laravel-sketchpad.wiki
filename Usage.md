@@ -9,4 +9,6 @@ Looking at the interface:
 
 As a user, you navigate through controllers and methods using the browser, then adjust parameters to interactively view the output.
 
+## Live updating
+
 If you have the companion [Sketchpad Reload](Sketchpad-Reload) module installed, you can also modify your application's files and have the results transparently loaded back into Sketchpad. This 2-way update makes it quick and easy to develop code in an interactive manner.
