@@ -3,7 +3,7 @@ The setup page will load automatically the first time you try to use Sketchpad.
 ![image](https://cloud.githubusercontent.com/assets/132681/24483086/b314bb8c-14ed-11e7-818c-813daa9bd202.png)
 
 
-Sketchpad (and its subfolders) can be installed anywhere in your project, and you have the choice of 4 editable install presets:
+Sketchpad – and its [subfolders](Settings) – can be installed anywhere in your project, and you have the choice of 4 editable install presets:
 
 ### Separate
 
