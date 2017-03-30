@@ -22,3 +22,7 @@ public function typeCasting($string = 'hello', $number = 1, $boolean = true)
     // do something with parameters
 }
 ```
+
+## Live updating
+
+If you have the companion [Sketchpad Reload](Sketchpad-Reload) module installed, you can also modify your application's files and have the results transparently loaded back into Sketchpad. This 2-way update makes it quick and easy to develop code in an interactive manner.
