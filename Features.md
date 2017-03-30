@@ -11,4 +11,4 @@ Some of the functionality exists by way of front-end features, and some by way o
 
 Rather than detail them all in this Wiki, you can interactively experiment and even modify them in the installed demo code.
 
-To get started, install the package, then simply navigate the controller navigation.
+To get started, [install](Installation) the package, then simply navigate the controller navigation.
