@@ -2,7 +2,8 @@ The settings page allows you to configure what Sketchpad takes in and puts out.
 
 # Paths
 
-The paths section allows to configure your main project input. All paths are **root-relative** locations to folders in your project.
+The paths section allows to configure your main project input. All paths are **root-relative** locations to folders in your project. When entering paths, an indicator will tell you if the path is valid.
+
 
 ### Controllers
 
@@ -12,7 +13,7 @@ By defaults, Sketchpad comes configured with 3 controller folders, which show in
 
 Each folder can be reordered, toggled or deleted (Careful! There is no undo). 
 
-Click the "Add path" button to add new name > path pairings. When you enter paths, an indicator will tell you if the path is valid.
+Click the "Add path" button to add new **name:path** pairings.
 
 ### Views and Assets
 
@@ -33,7 +34,7 @@ Simply list assets locally (using the special `/sketchpad/user/` path, or global
 
 ![assets](https://cloud.githubusercontent.com/assets/132681/24483986/ad51fa24-14f3-11e7-9338-d32e971ef116.png)
 
-Note that user assets are loaded via a binary passthrough, and not directly from the filesystem.
+Note that user assets are loaded via a binary passthrough, and not directly from the filesystem, so there is no need for these assets to be in your `public/` folder.
 
 # Reloading
 
