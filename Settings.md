@@ -29,12 +29,7 @@ Sketchpad allows you to load custom assets into the main Sketchpad UI, to perhap
 
 Simply list assets locally (using the special `/sketchpad/user/` path, or globally, perhaps using a CDN:
 
-```
-/sketchpad/user/styles.css
-/sketchpad/user/scripts.js
-/sketchpad/user/my-custom-lib.js
-https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js
-```
+![image](https://cloud.githubusercontent.com/assets/132681/24483986/ad51fa24-14f3-11e7-9338-d32e971ef116.png)
 
 Note that user assets are loaded via a binary passthrough, and not directly from the filesystem.
 
