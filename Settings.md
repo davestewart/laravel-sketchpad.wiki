@@ -33,16 +33,13 @@ Simply list assets locally (using the special `/sketchpad/user/` path, or global
 
 Note that user assets are loaded via a binary passthrough, and not directly from the filesystem.
 
-# Live Reload
+# Reloading
 
-[Sketchpad Reload](https://github.com/davestewart/laravel-sketchpad-reload) is Node module that provides file watching and live-reloading capability to Sketchpad.
+Resources and assets can be reloaded via the companion [Sketchpad Reload](Sketchpad-Reload) module:
 
-Full installation and configuration information is available on its GitHub page.
+![image](https://cloud.githubusercontent.com/assets/132681/24484322/8a4d45cc-14f5-11e7-854d-29ad1a0e772f.png)
 
-However, its settings UI looks like this:
-
-![sketchpad reload](https://cloud.githubusercontent.com/assets/132681/24475693/b25c5314-14c8-11e7-9575-d434fa95594c.png) 
-
+Full installation and configuration information is available on its [GitHub](https://github.com/davestewart/laravel-sketchpad-reload) page.
 
 # UI
 
