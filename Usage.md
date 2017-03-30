@@ -1,10 +1,12 @@
-Interacting with your application using Sketchpad is easy. The image below shows a demo controller from the Sketchpad install: 
+Interacting with your application using Sketchpad is easy.
 
 ![sketchpad](https://cloud.githubusercontent.com/assets/132681/18911548/98d0acde-8575-11e6-8632-4297f850f5d3.png)
 
-Looking at the interface:
+Looking at the image above:
 
 - on the left is the main navigation, showing all configured controllers and methods
 - on the right is the current method's input and output
 
 As a user, you navigate through controllers and methods using the browser, then adjust parameters to interactively view the output.
+
+You can add as many folders, controllers and methods as you like. They do not need to be in your main controllers folder; in fact Sketchpad's [Setup](Setup) routine encourages you to install Sketchpad separately from your main site or application.
