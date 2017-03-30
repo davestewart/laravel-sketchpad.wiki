@@ -1,6 +1,6 @@
 Sketchpad is a good-looking, interactive front-end for your Laravel back-end; a place to write, test, experiment and execute code, or just a place to group useful tools and functions you want easy access to.
 
-![sketchpad](https://cloud.githubusercontent.com/assets/132681/18911548/98d0acde-8575-11e6-8632-4297f850f5d3.png)
+![image](https://cloud.githubusercontent.com/assets/132681/24509000/14ee5b96-155d-11e7-95ed-7712a32dceb6.png)
 
 ## What it does
 
