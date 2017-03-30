@@ -1,4 +1,4 @@
-Because Sketchpad has such a large amount of interactive features, a large part of the help is actually built in to the application.
+Because Sketchpad has such a large amount of interactive features, a large part of the help is actually built in to the application:
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24507481/7a1f5aec-1558-11e7-96ae-50e1de464476.png)
 
