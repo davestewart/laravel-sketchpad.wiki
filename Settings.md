@@ -10,7 +10,9 @@ By defaults, Sketchpad comes configured with 3 controller folders, which show in
 
 ![controllers](https://cloud.githubusercontent.com/assets/132681/24483406/cfbf0ac4-14ef-11e7-8cab-4881824c6155.png)
 
-Each folder can be reordered, toggled or deleted (Careful! There is no undo) and you can add new folders too.
+Each folder can be reordered, toggled or deleted (Careful! There is no undo). 
+
+Click the "Add path" button to add new name > path pairings. When you enter paths, an indicator will tell you if the path is valid.
 
 ### Views and Assets
 
