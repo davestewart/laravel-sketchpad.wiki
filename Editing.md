@@ -1,11 +1,15 @@
-Editing controllers is also easy.
+Sketchpads shows a verbatim view of your controller configuration on the front-end:
 
-Configured controllers in the back end are mirrored 1:1 in the front end:
+![image](https://cloud.githubusercontent.com/assets/132681/24504764/649d92d2-154f-11e7-8d3f-6d896bc9ba2f.png)
+
+In the UI:
 
 - The controllers list shows on the far left
 - The method from each controller show next to that
 - The parameters and comments from each method show in the top section on the right
 - The result of each method call show on in the bottom section on the right
+
+## Interactive method parameters
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24484436/29b7a9ae-14f6-11e7-9d8c-2fb14f082acb.png)
 
@@ -18,5 +22,7 @@ public function typeCasting($string = 'hello', $number = 1, $boolean = true)
     // do something with parameters
 }
 ```
+
+## Live updating
 
 If [Sketchpad Reload](Sketchpad-Reload) is installed and running, edits you make in the back end code will immediately update in the front end UI.
