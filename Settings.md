@@ -4,7 +4,7 @@ The settings page allows you to configure what Sketchpad takes in and puts out.
 
 The paths section allows to configure your main project input. All paths are **root-relative** locations to folders in your project.
 
-## Controllers
+### Controllers
 
 By defaults, Sketchpad comes configured with 3 controller folders, which show in the main Sketchpad UI:
 
@@ -12,7 +12,7 @@ By defaults, Sketchpad comes configured with 3 controller folders, which show in
 
 Each folder can be reordered, toggled or deleted (Careful! There is no undo) and you can add new folders too.
 
-## Views and Assets
+### Views and Assets
 
 These folders provide locations to store and retrieve custom assets:
 
