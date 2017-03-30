@@ -11,7 +11,7 @@ To display interactive parameter inputs in the front end from with which to pass
 provide pre-filled optional parameters in your method signatures:
 
 ```php
-public function typeCasting($string = 'hello', $number = 1, $boolean = true, $mixed = null)
+public function typeCasting($string = 'hello', $number = 1, $boolean = true)
 {
     // do something with parameters
 }
