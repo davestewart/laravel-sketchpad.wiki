@@ -3,4 +3,4 @@
 - [Usage](Usage)
 - [Editing](Editing)
 - [Settings](Settings)
-- [LiveReload](LiveReload)
+- [Reloading](Reloading)
