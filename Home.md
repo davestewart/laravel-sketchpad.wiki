@@ -16,5 +16,6 @@ It comes with a bunch of useful tools and PHP functions to make it easy to rattl
 - Develop tools and utilities for everyday work
 - Debug applications in the same environment they're running in 
 - Practice with new libraries or APIs with your existing code
+- Double check how that rarely-used function actually works
 - Move all that "secret" code to somewhere more manageable 
-- Generate one-off reports
+- Generate and manage reports
