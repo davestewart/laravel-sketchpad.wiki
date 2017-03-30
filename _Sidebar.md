@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Usage](Usage)
+- [Editing](Editing)
 - [Settings](Settings)
 - [LiveReload](LiveReload)
