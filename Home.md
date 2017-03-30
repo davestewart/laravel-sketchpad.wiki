@@ -14,6 +14,7 @@ It comes with a bunch of useful tools and PHP functions to make it easy to rattl
 
 - Test out new coding ideas
 - Develop tools and utilities for everyday work
+- Document existing features and tools
 - Debug applications in the same environment they're running in 
 - Practice with new libraries or APIs with your existing code
 - Double check how that rarely-used function actually works
