@@ -35,7 +35,7 @@ Note that user assets are loaded via a binary passthrough, and not directly from
 
 # Reloading
 
-Resources and assets can be reloaded via the companion [Sketchpad Reload](Sketchpad-Reload) module:
+Resources and assets can be reloaded via the companion **Sketchpad Reload** module:
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24484322/8a4d45cc-14f5-11e7-854d-29ad1a0e772f.png)
 
