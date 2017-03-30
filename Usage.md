@@ -1,6 +1,6 @@
 Once installed, using Sketchpad is easy.
 
-The image below shows all a demo controller from the Sketchpad install: 
+The image below shows a demo controller from the Sketchpad install: 
 
 ![sketchpad](https://cloud.githubusercontent.com/assets/132681/18911548/98d0acde-8575-11e6-8632-4297f850f5d3.png)
 
