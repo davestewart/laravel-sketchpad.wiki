@@ -4,6 +4,7 @@
 - [Usage](Usage)
 - [Editing](Editing)
 - [Features](Features)
+- [Functions](Functions)
 - [Tools](Tools)
 - [Settings](Settings)
 - [Sketchpad Reload](Sketchpad-Reload)
