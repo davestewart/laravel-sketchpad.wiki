@@ -14,21 +14,29 @@ Each folder can be reordered, toggled or deleted (Careful! There is no undo) and
 
 ### Views and Assets
 
-Your user `views` and `assets` folders provide locations to store custom assets:
+These folders provide locations to store and retrieve custom assets:
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24483571/1a538c94-14f1-11e7-85fa-9fe696e32dc4.png)
 
-Your user `views` folder allows you to load Laravel Blade templates directly from your using the special package syntax:
+You can load Blade templates from your `views/` folder using the special package syntax `view('sketchpad::somefile')` 
 
-```php
-echo view('sketchpad::somefile')
-``` 
-
-Your user `assets` folder provides you with a single location from which to load styles and scripts to customise the front end (see next section)
+Script and style files you place in your `assets/` folder will be available to be loaded into the main Sketchpad UI (see next section).
 
 
 # Assets
 
+Sketchpad allows you to load custom assets into the main Sketchpad UI, to perhaps interact with back end code, or even modify the UI.
+
+Simply list assets locally (using the special `/sketchpad/user/` path, or globally, perhaps using a CDN:
+
+```
+/sketchpad/user/styles.css
+/sketchpad/user/scripts.js
+/sketchpad/user/my-custom-lib.js
+https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js
+```
+
+Note that user assets are loaded via a binary passthrough, and not directly from the filesystem.
 
 # Live Reload
 
