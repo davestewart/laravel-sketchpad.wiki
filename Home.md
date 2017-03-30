@@ -7,9 +7,3 @@ It lists controllers and methods from folders of your choice, and allows you to 
 You can navigate to, and run any controller method, even modify parameter values, all from a friendly UI.
 
 It comes with a bunch of useful tools and PHP functions to make it easy to rattle out quick coding tests.
-
-
-
-> Next: [Installation](Installation)
-
-- [Usage](Usage)
