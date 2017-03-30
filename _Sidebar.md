@@ -2,6 +2,7 @@
 - [Installation](Installation)
 - [Setup](Setup)
 - [Usage](Usage)
+- [Help](Help)
 - [Editing](Editing)
 - [Features](Features)
 - [Functions](Functions)
