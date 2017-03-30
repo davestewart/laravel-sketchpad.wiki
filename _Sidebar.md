@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Installation](Installation)
+- [Setup](Setup)
 - [Usage](Usage)
 - [Editing](Editing)
 - [Features](Features)
