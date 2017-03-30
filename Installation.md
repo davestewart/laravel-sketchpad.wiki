@@ -18,7 +18,7 @@ Now, load your site and visit the top-level URL `sketchpad/`, i.e.:
 http://yoursite.dev/sketchpad/
 ```
 
-The Sketchpad setup page should load, and you will be able to configure paths, after which the application should install.
+The Sketchpad [Setup](Setup) page should load, and you will be able to configure paths, after which the application should install.
 
 If you get any errors, the installer will attempt to help you through them.
 
