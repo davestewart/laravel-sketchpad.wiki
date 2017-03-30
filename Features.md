@@ -9,6 +9,6 @@ Sketchpad provides a variety of features and functionality to make developing ne
 
 Some of the functionality exists by way of front-end features, and some by way of back-end code.
 
-Rather than detail them all in this Wiki, you can interactively experiment and even modify the code for them in the installed demo code.
+Rather than detail them all in this Wiki, you can interactively experiment and even modify them in the installed demo code.
 
 To get started, install the package, then simply navigate the controller navigation.
