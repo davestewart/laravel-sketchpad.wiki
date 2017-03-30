@@ -18,6 +18,6 @@ It comes with a bunch of useful tools and PHP functions to make it easy to rattl
 - Practice with new libraries or APIs with your existing code
 - Give new hires a place to get up to speed with the codebase
 - Double check how that rarely-used function actually works
-- Move all that "secret" code to somewhere more manageable 
-- Document existing features and tools
+- Give all that "secret" or commented-out code somewhere to live 
+- Live-document existing features and tools
 - Generate and manage reports
