@@ -8,7 +8,7 @@ The paths section allows to configure your main project input. All paths are **r
 
 By defaults, Sketchpad comes configured with 3 controller folders, which show in the main Sketchpad UI:
 
-![image](https://cloud.githubusercontent.com/assets/132681/24483406/cfbf0ac4-14ef-11e7-8cab-4881824c6155.png)
+![controllers](https://cloud.githubusercontent.com/assets/132681/24483406/cfbf0ac4-14ef-11e7-8cab-4881824c6155.png)
 
 Each folder can be reordered, toggled or deleted (Careful! There is no undo) and you can add new folders too.
 
@@ -16,7 +16,7 @@ Each folder can be reordered, toggled or deleted (Careful! There is no undo) and
 
 These folders provide locations to store and retrieve custom assets:
 
-![image](https://cloud.githubusercontent.com/assets/132681/24483571/1a538c94-14f1-11e7-85fa-9fe696e32dc4.png)
+![views and assets](https://cloud.githubusercontent.com/assets/132681/24483571/1a538c94-14f1-11e7-85fa-9fe696e32dc4.png)
 
 You can load Blade templates from your `views/` folder using the special package syntax `view('sketchpad::somefile')` 
 
@@ -29,14 +29,21 @@ Sketchpad allows you to load custom assets into the main Sketchpad UI, to perhap
 
 Simply list assets locally (using the special `/sketchpad/user/` path, or globally, perhaps using a CDN:
 
-![image](https://cloud.githubusercontent.com/assets/132681/24483986/ad51fa24-14f3-11e7-9338-d32e971ef116.png)
+![assets](https://cloud.githubusercontent.com/assets/132681/24483986/ad51fa24-14f3-11e7-9338-d32e971ef116.png)
 
 Note that user assets are loaded via a binary passthrough, and not directly from the filesystem.
 
 # Live Reload
 
-Info about live reload
+[Sketchpad Reload](https://github.com/davestewart/laravel-sketchpad-reload) is Node module that provides file watching and live-reloading capability to Sketchpad.
 
+Full installation and configuration information is available on its GitHub page.
+
+However, its settings UI looks like this:
+
+![sketchpad reload](https://cloud.githubusercontent.com/assets/132681/24475693/b25c5314-14c8-11e7-9575-d434fa95594c.png) 
 
 
 # UI
+
+Finally, you can update various front end components using the UI controls provided at the bottom of the settings page.
