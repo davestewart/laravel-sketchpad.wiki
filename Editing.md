@@ -22,7 +22,3 @@ public function typeCasting($string = 'hello', $number = 1, $boolean = true)
     // do something with parameters
 }
 ```
-
-## Live updating
-
-If [Sketchpad Reload](Sketchpad-Reload) is installed and running, edits you make in the back end code will immediately update in the front end UI.
