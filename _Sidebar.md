@@ -1,7 +1,7 @@
 - [Home](Home)
+- [Features](Features)
 - [Installation](Installation)
 - [Usage](Usage)
 - [Editing](Editing)
-- [Features](Features)
 - [Settings](Settings)
 - [Sketchpad Reload](Sketchpad-Reload)
