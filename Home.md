@@ -8,7 +8,8 @@ You can navigate to, and run any controller method, even modify parameter values
 
 It comes with a bunch of useful tools and PHP functions to make it easy to rattle out quick coding tests.
 
-## Next steps
 
-- [Installation](Installation)
+
+> Next: [Installation](Installation)
+
 - [Usage](Usage)
