@@ -1,4 +1,4 @@
-Sketchpads shows a verbatim view of your controller configuration on the front-end:
+Sketchpads shows a verbatim view of your controller configuration on the front-end.
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24504764/649d92d2-154f-11e7-8d3f-6d896bc9ba2f.png)
 
