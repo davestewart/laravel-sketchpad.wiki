@@ -10,7 +10,7 @@ Sketchpad provides a complete structure of controllers, methods, views and asset
 
 You can navigate methods, interactively modify parameters, even [live-reload](https://github.com/davestewart/laravel-sketchpad-reload) the code you're working on, all from a friendly UI.
 
-It comes with a bunch of useful tools and PHP functions to make it easy to rattle out quick coding tests.
+It comes with a bunch of useful tools and PHP functions to make it easy to develop new and debug existing code.
 
 ## Uses
 
