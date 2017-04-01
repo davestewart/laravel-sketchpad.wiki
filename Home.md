@@ -1,12 +1,14 @@
-Sketchpad is a good-looking, interactive front-end for your Laravel back-end; a place to write, test, experiment and execute code, or just a place to group useful tools and functions you want easy access to.
+Sketchpad is a good-looking and highly-interactive, bolt-on development environment for your existing Laravel site.
+
+It's a place to write, test, experiment and execute code, or just a place to group useful tools and functions you want easy access to.
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24509000/14ee5b96-155d-11e7-95ed-7712a32dceb6.png)
 
-## What it does
+## Overview
 
-It lists controllers and methods from folders of your choice, and allows you to run them without setting up routing, views, etc.
+Sketchpad provides a complete structure of controllers, methods, views and assets, with automatic routing and many other features.
 
-You can navigate to, and run any controller method, even modify parameter values, all from a friendly UI.
+You can navigate methods, interactively modify parameters, and live-reload the code you're working on, all from a friendly UI.
 
 It comes with a bunch of useful tools and PHP functions to make it easy to rattle out quick coding tests.
 
