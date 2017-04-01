@@ -23,6 +23,8 @@ public function typeCasting($string = 'hello', $number = 1, $boolean = true)
 }
 ```
 
+Note that Sketchpad controllers are run through the same system as standard Laravel controllers, so support dependency injection, route model binding and middleware. 
+
 ## Live updating
 
 If you have the companion [Sketchpad Reload](Sketchpad-Reload) module installed, as you save your files and have the results are transparently loaded back into Sketchpad. 
