@@ -1,4 +1,4 @@
-Sketchpad is a good-looking and highly-interactive, bolt-on development environment for your existing Laravel site.
+Sketchpad is an innovative and attractive bolt-on development environment for your existing Laravel site.
 
 It's a place to write, test, experiment and execute code, or just a place to group useful tools and functions you want easy access to.
 
