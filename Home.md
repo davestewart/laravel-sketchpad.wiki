@@ -6,7 +6,7 @@ It's a place to write, test, experiment and execute code, or just a place to gro
 
 ## Overview
 
-Sketchpad provides a complete structure of controllers, methods, views and assets, with automatic routing and many other features.
+Sketchpad provides an alternative structure of controllers, methods, views and assets, with automatic routing and many other features.
 
 You can navigate methods, interactively modify parameters, even [live-reload](https://github.com/davestewart/laravel-sketchpad-reload) the code you're working on, all from a friendly UI.
 
