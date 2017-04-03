@@ -27,5 +27,3 @@ http://yoursite.dev/sketchpad/
 The Sketchpad [Setup](Setup) page should load, and you will be able to configure paths, after which the application should install.
 
 If you get any errors, the installer will attempt to help you through them.
-
-EDIT: If setup fails running the `example controller`, drop into the console and run `composer dumpautoload`.
