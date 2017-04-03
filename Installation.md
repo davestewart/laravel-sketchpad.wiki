@@ -22,3 +22,4 @@ The Sketchpad [Setup](Setup) page should load, and you will be able to configure
 
 If you get any errors, the installer will attempt to help you through them.
 
+EDIT: If setup fails running the `example controller`, drop into the console and run `composer dumpautoload`.
