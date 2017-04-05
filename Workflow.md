@@ -6,6 +6,17 @@ Sketchpad workflow entails creating and editing controllers, and interacting wit
 
 Adding code to Sketchpad is as simple as creating controllers and adding methods.
 
+You can view controllers from anywhere in your project. The default install shows the following controller folders:
+
+```
+sketchpad/controllers
+vendor/davestewart/sketchpad/src/help
+```
+
+You can [add as many folders](Settings), controllers and methods as you like. 
+
+## Editing code
+
 Anything you write in your editor will show verbatim in the front end:
 
 - Controllers and methods will show in a list on the left
@@ -13,11 +24,8 @@ Anything you write in your editor will show verbatim in the front end:
 - Optional method parameters will show as UI controls below that
 - Echo or return data from methods to output in the UI
 
-You can [add as many folders](Settings), controllers and methods as you like. 
 
-They do not need to be in your main controllers folder; in fact Sketchpad's [Setup](Setup) routine encourages you to install Sketchpad separately from your main site or application.
-
-## Interact with method parameters
+## Interacting with code
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24484436/29b7a9ae-14f6-11e7-9d8c-2fb14f082acb.png)
 
