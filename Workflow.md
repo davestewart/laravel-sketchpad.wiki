@@ -1,13 +1,14 @@
-Sketchpads shows a verbatim view of your controller configuration on the front-end.
+Sketchpad workflow entails creating and editing controllers, and interacting with them in the front-end.
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24504764/649d92d2-154f-11e7-8d3f-6d896bc9ba2f.png)
 
-In the UI:
+Anything you write in your editor will show verbatim in the front end:
 
-- The controllers list shows on the far left
-- The method from each controller show next to that
-- The parameters and comments from each method show in the top section on the right
-- The result of each method call show on in the bottom section on the right
+- Controllers and methods will show in a list on the left
+- Method name and doc comments will show as metadata on the right
+- Optional method parameters will show as UI controls below that
+- Echo or return data from methods to output in the UI
+- Use Sketchpad Reload to update the UI with IDE changes in real time
 
 ## Interactive method parameters
 
