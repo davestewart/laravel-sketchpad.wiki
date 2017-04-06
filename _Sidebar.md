@@ -12,7 +12,7 @@ Usage
 - [Features](Features)
 - [Workflow](Workflow)
 - [Functions](Functions)
-- [Sketchpad Reload](Sketchpad-Reload)
+- [Live reloading](Sketchpad-Reload)
 
 Resources
 
