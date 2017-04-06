@@ -1,8 +1,8 @@
 Overview
 
 - [Home](Home)
-- [Usage](Usage)
 - [Features](Features)
+- [Usage](Usage)
 
 Installation
 
