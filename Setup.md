@@ -2,6 +2,7 @@ The setup page will load automatically the first time you try to use Sketchpad.
 
 ![image](https://cloud.githubusercontent.com/assets/132681/24483086/b314bb8c-14ed-11e7-818c-813daa9bd202.png)
 
+## Paths
 
 Sketchpad – and its [subfolders](Settings) – can be installed anywhere in your project, and you have the choice of 4 editable presets:
 
@@ -73,3 +74,17 @@ Full control over the installation; choose your own folders, paths, routes, etc.
 	    |       +- views?
 	    +- ...
 
+
+## Autoloader
+
+If you choose to install your controllers folder outside of your existing `app/` folder, Composer will need to know so it can load the classes.
+
+This is fairly simple; if you choose a base directory of `sketchpad` and a namespace prefix of `Sketchpad`, the PSR-4 mapping will be saved as so:
+
+```
+"psr-4": {
+    "Sketchpad\\": "sketchpad/"
+}
+```
+
+If you choose to install Sketchpad within your existing application, there'll be no change to your `composer.json`. 
