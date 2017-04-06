@@ -9,12 +9,12 @@ Installation
 Usage
 
 - [Usage](Usage)
+- [Features](Features)
 - [Workflow](Workflow)
 - [Sketchpad Reload](Sketchpad-Reload)
 
 Resources
 
 - [Help](Help)
-- [Features](Features)
 - [Functions](Functions)
 - [Tools](Tools)
