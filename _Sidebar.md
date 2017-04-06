@@ -11,10 +11,10 @@ Usage
 - [Usage](Usage)
 - [Features](Features)
 - [Workflow](Workflow)
+- [Functions](Functions)
 - [Sketchpad Reload](Sketchpad-Reload)
 
 Resources
 
 - [Help](Help)
-- [Functions](Functions)
 - [Tools](Tools)
