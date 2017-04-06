@@ -1,4 +1,8 @@
+Overview
+
 - [Home](Home)
+- [Usage](Usage)
+- [Features](Features)
 
 Installation
 
@@ -8,8 +12,6 @@ Installation
 
 Usage
 
-- [Usage](Usage)
-- [Features](Features)
 - [Workflow](Workflow)
 - [Functions](Functions)
 - [Live reloading](Sketchpad-Reload)
