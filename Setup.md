@@ -3,11 +3,11 @@ The setup page will load automatically the first time you try to use Sketchpad.
 ![image](https://cloud.githubusercontent.com/assets/132681/24483086/b314bb8c-14ed-11e7-818c-813daa9bd202.png)
 
 
-Sketchpad – and its [subfolders](Settings) – can be installed anywhere in your project, and you have the choice of 4 editable install presets:
+Sketchpad – and its [subfolders](Settings) – can be installed anywhere in your project, and you have the choice of 4 editable presets:
 
 ### Separate
 
-Sketchpad functions separately from your app; easiest for version control
+Sketchpad functions separately from your app; great for development
 
 	+- yourapp.dev
 	    +- app
@@ -17,6 +17,8 @@ Sketchpad functions separately from your app; easiest for version control
 	    |   +- controllers
 	    |   +- views
 	    +- ...
+
+If all you want is a development playground for an existing project, this is the recommended setup because it keeps everything in a single subfolder, making it easier to ignore from version control.
 
 ### Integrated
 
@@ -70,8 +72,4 @@ Full control over the installation; choose your own folders, paths, routes, etc.
 	    |       +- assets?
 	    |       +- views?
 	    +- ...
-
-
-
-To use Sketchpad as a development playground for an existing project, the default "separate" setup is recommended, which allows you to keep everything in one place, and makes version control easier.
 
