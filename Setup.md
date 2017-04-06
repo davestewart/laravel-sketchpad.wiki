@@ -18,7 +18,7 @@ Sketchpad functions separately from your app; great for development
 	    |   +- views
 	    +- ...
 
-If all you want is a development playground for an existing project, this is the recommended setup because it keeps everything in a single subfolder, making it easier to ignore from version control.
+This is the recommended setup if you just want a bolt-on development environment, because it keeps everything in a single subfolder, making it easier to ignore from version control.
 
 ### Integrated
 
