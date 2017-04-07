@@ -1,7 +1,7 @@
 To install the package, run the following from your site's root directory:
 
 ```
-composer require davestewart/sketchpad:^1.0.0@RC4
+composer require davestewart/sketchpad:^1.0.0-RC4
 ```
 
 If you want to update an existing installation, update your `composer.json` then run `composer update`:
