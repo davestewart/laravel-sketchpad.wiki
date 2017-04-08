@@ -4,12 +4,6 @@ To install the package, run the following from your site's root directory:
 composer require davestewart/sketchpad:^1.0.0-rc4
 ```
 
-If you want to update an existing installation, update your `composer.json` then run `composer update`:
-
-```
-"davestewart/sketchpad": "1.0.0-rc4"
-```
-
 Once installed, you'll need to add a reference to the Sketchpad service provider in your app config, found at `config/app.php`.
 
 At the bottom of the entry to `providers` add the following entry:
