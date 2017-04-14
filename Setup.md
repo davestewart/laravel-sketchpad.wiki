@@ -4,7 +4,15 @@ The setup page will load automatically the first time you try to use Sketchpad.
 
 ## Paths
 
-Sketchpad – and its [subfolders](Settings) – can be installed anywhere in your project, and you have the choice of 4 editable presets:
+Sketchpad needs to know the location of 3 types of **resources** to be able to work:
+
+- `controllers/` to store and run your code
+- `views/` to display custom HTML layouts
+- `assets/` to customise the UI or run custom JavaScript
+
+These folders can be installed **outside** of your main application, or you can use your **existing** folders, depending on the setup you want to run. 
+
+To make the decision easier, Sketchpad offers a choice of 4 editable **presets**:
 
 ### Separate
 
@@ -19,7 +27,7 @@ Sketchpad functions separately from your app; great for development
 	    |   +- views
 	    +- ...
 
-This is the recommended setup if you just want a bolt-on development environment, because it keeps everything in a single subfolder, making it easier to ignore from version control.
+**This is the recommended setup** if you just want a bolt-on development environment, because it keeps everything in a single subfolder, outside of your app, separating concerns and making it easier to version control.
 
 ### Integrated
 
