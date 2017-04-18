@@ -2,7 +2,7 @@ Sketchpad is an innovative, bolt-on development environment for your existing La
 
 It's a place to write, test, experiment and execute code, or just a place to group useful tools and functions you want easy access to.
 
-![image](https://cloud.githubusercontent.com/assets/132681/24509000/14ee5b96-155d-11e7-95ed-7712a32dceb6.png)
+![sketchpad-demo-compressed](https://cloud.githubusercontent.com/assets/132681/25131862/479d7360-243f-11e7-9e5f-b4b5795fc78b.gif)
 
 
 ## Overview
