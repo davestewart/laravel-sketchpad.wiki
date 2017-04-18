@@ -1,6 +1,6 @@
 Sketchpad is nice place to collect application and admin tools, and ships with various examples to give you some ideas.
 
-![sketchpad-tools](https://cloud.githubusercontent.com/assets/132681/25142110/aa3a2b94-245d-11e7-8da4-ae21660d251a.gif)
+[![sketchpad-tools](https://cloud.githubusercontent.com/assets/132681/25142110/aa3a2b94-245d-11e7-8da4-ae21660d251a.gif)](https://cloud.githubusercontent.com/assets/132681/25142110/aa3a2b94-245d-11e7-8da4-ae21660d251a.gif)
 
 The tools that come with Sketchpad are:
 
