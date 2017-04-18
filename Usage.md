@@ -1,6 +1,6 @@
 Interacting with your application using Sketchpad is easy.
 
-[![sketchpad-basics](https://cloud.githubusercontent.com/assets/132681/25141888/f3ef0684-245c-11e7-93c3-fe90dce9397b.gif)](https://cloud.githubusercontent.com/assets/132681/25141888/f3ef0684-245c-11e7-93c3-fe90dce9397b.gif)
+<a href="https://cloud.githubusercontent.com/assets/132681/25141888/f3ef0684-245c-11e7-93c3-fe90dce9397b.gif" target="_blank"><img src="https://cloud.githubusercontent.com/assets/132681/25141888/f3ef0684-245c-11e7-93c3-fe90dce9397b.gif"></a>
 
 In the UI above:
 
