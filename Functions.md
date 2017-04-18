@@ -1,4 +1,6 @@
-Sketchpad has been carefully designed to create good-looking output, so comes with a range of helper functions that you can use in your Sketchpad methods.
+Sketchpad has been carefully designed to create good-looking output, so comes with a range of helper functions that you can use in your Sketchpad methods:
+
+![sketchpad-output](https://cloud.githubusercontent.com/assets/132681/25142055/7dad309e-245d-11e7-8a31-72af2dd51929.gif)
 
 The demo controllers that ship with Sketchpad show all these functions interactively. Just install and navigate to test.
 
