@@ -1,6 +1,6 @@
 The setup page will load automatically the first time you try to use Sketchpad.
 
-![image](https://cloud.githubusercontent.com/assets/132681/24483086/b314bb8c-14ed-11e7-818c-813daa9bd202.png)
+![sketchpad-install](https://cloud.githubusercontent.com/assets/132681/25141951/2a99ed02-245d-11e7-9ad1-98ae9b681a07.gif)
 
 ## Paths
 
