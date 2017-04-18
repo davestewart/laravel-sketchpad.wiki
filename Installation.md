@@ -20,6 +20,4 @@ http://yoursite.dev/sketchpad/
 
 The Sketchpad [Setup](Setup) page should load, and you will be able to configure paths, after which the application should install:
 
-![sketchpad-install](https://cloud.githubusercontent.com/assets/132681/25141951/2a99ed02-245d-11e7-9ad1-98ae9b681a07.gif)
-
 If you get any errors, the installer will attempt to help you through them.
