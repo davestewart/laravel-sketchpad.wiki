@@ -1,6 +1,6 @@
 Interacting with your application using Sketchpad is easy.
 
-![sketchpad](https://cloud.githubusercontent.com/assets/132681/18911548/98d0acde-8575-11e6-8632-4297f850f5d3.png)
+![sketchpad-basics](https://cloud.githubusercontent.com/assets/132681/25141888/f3ef0684-245c-11e7-93c3-fe90dce9397b.gif)
 
 In the UI above:
 
