@@ -8,8 +8,8 @@ Installation
 
 - [Installation](Installation)
 - [Setup](Setup)
-- [Settings](Settings)
 - [Admin](Admin)
+- [Settings](Settings)
 
 Usage
 
