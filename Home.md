@@ -13,6 +13,11 @@ You can navigate methods, interactively modify parameters, and even [live-reload
 
 Additional tooling and functionality is designed to make it quick and easy to develop or debug new tools, features and code.
 
+## Demo
+
+A live demo can be found here:
+
+- http://sketchpad.davestewart.io/sketchpad
 
 ## Uses
 
