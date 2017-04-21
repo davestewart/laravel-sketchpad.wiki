@@ -20,7 +20,7 @@ You can manually edit these values to `false` to prevent [Setup](Setup) being re
 
 ## Per-user overrides
 
-If you want to override settings per user, you can set session variables which Sketchpad will merge with the files settings in when it loads.
+If you want to override settings per user, you can set session variables which Sketchpad will merge with the above settings when it loads.
 
 To override values, run the following in `AppServiceProvider::boot()`:
 
