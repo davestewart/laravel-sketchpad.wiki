@@ -9,6 +9,7 @@ Installation
 - [Installation](Installation)
 - [Setup](Setup)
 - [Settings](Settings)
+- [Admin](Admin)
 
 Usage
 
@@ -20,4 +21,3 @@ Resources
 
 - [Help](Help)
 - [Tools](Tools)
-- [Admin](Admin)
