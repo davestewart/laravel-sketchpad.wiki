@@ -20,3 +20,4 @@ Resources
 
 - [Help](Help)
 - [Tools](Tools)
+- [Admin](Admin)
