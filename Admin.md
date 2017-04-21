@@ -1,0 +1,1 @@
+Sketchpad has some basic functionality to enable administrative privileges to bet set.
