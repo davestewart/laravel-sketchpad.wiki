@@ -1,4 +1,4 @@
-Sketchpad has some basic functionality to enable administrative privileges to bet set.
+Sketchpad has some basic functionality to set administrative privileges.
 
 ## Admin file
 
