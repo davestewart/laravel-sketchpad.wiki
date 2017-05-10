@@ -38,11 +38,11 @@ Because Sketchpad offers such a unique environment in which to write and run cod
 
 - Test out new coding ideas
 - Develop tools and utilities for everyday work
-- Auto-scaffold an entire site (using the "Application" setup type) 
 - Debug applications in the same environment they're running in 
 - Practice with new libraries or APIs with your existing code
 - Give new hires a place to get up to speed with the codebase
 - Double check how that rarely-used function actually works
 - Give all that "secret" or commented-out code somewhere to live 
+- Auto-scaffold an entire site (using the "Application" setup type) 
 - Live-document existing features and tools
 - Generate and manage reports
