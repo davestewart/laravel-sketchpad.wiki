@@ -21,19 +21,19 @@ A live demo can be found here:
 
 ## Comparisons
 
-Compared to other methods of running code, Sketchpad offers a more complete experience:
+Compared to other methods of running code, Sketchpad offers a more complete developer experience:
 
-&nbsp;          | Tinker | Tests | Jobs | Commands | Controllers | Sketchpad
-:---------------|:------:|:-----:|:----:|:--------:|:-----------:|:---------:
-Simple          | x      |       |      |          | x           | x
-Interactive     | x      |       |      | x        | x           | x
-Flexible        | x      |       | x    |          | x           | x
-Powerful        |        |       | x    | x        | x           | x
-Configurable    |        | x     | x    | x        | x           | x
-Automatable     |        | x     | x    | x        |             | Planned
-Deployable      |        |       | x    | x        | x           | x
-Visual          |        |       |      |          | x           | x
-User-friendly   |        |       |      |          |             | x
+&nbsp;          | Sketchpad | Controllers | Tinker | Commands | Jobs | Tests 
+:---------------|:---------:|:-----------:|:------:|:--------:|:----:|:-----:
+Simple          | x         | x           | x      |          |      |       
+Interactive     | x         | x           | x      | x        |      |       
+Flexible        | x         | x           | x      |          | x    |       
+Powerful        | x         | x           |        | x        | x    |       
+Configurable    | x         | x           |        | x        | x    | x     
+Automatable     | Planned   |             |        | x        | x    | x     
+Deployable      | x         | x           |        | x        | x    |       
+Visual          | x         | x           |        |          |      |       
+Navigable       | x         |             |        |          |      |       
 
 ## Uses
 
