@@ -21,16 +21,19 @@ A live demo can be found here:
 
 ## Comparisons
 
-Compared to other methods of running code, Sketchpad offers a wider range of options than each one alone:
+Compared to other methods of running code, Sketchpad offers a more complete experience:
 
-&nbsp; | Tinker | Controllers | Jobs | Tests | Sketchpad
-:-------|:------:|:-----------:|:----:|:-----:|:---------:
-Interactive | x |   |   |   | x
-Visual | x | x |   |   | x
-Flexible | x | x | x |   | x
-Configurable |   | x | x | x | x
-Deployable |   | x | x |   | x
-Automatable |   |   | x | x | Planned
+&nbsp;          | Tinker | Jobs | Commands | Tests | Controllers | Sketchpad
+:---------------|:------:|:----:|:--------:|:-----:|:-----------:|:---------:
+Simple          | x      |      |          |       | x           | x
+Interactive     | x      |      | x        |       | x           | x
+Flexible        | x      | x    |          |       | x           | x
+Powerful        |        | x    | x        |       | x           | x
+Configurable    |        | x    | x        | x     | x           | x
+Automatable     |        | x    | x        | x     |             | Planned
+Deployable      |        | x    | x        |       | x           | x
+Visual          |        |      |          |       | x           | x
+User-friendly   |        |      |          |       |             | x
 
 ## Uses
 
