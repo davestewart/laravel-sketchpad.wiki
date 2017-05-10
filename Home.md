@@ -32,6 +32,7 @@ Powerful        | x         | x           |        | x        | x    |
 Configurable    | x         | x           |        | x        | x    | x     
 Automatable     | Planned   |             |        | x        | x    | x     
 Deployable      | x         | x           |        | x        | x    |       
+Watchable       | x         |             |        |          |      | x     
 Visual          | x         | x           |        |          |      |       
 Navigable       | x         |             |        |          |      |       
 
