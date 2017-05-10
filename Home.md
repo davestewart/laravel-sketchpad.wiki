@@ -2,7 +2,7 @@ Sketchpad is an innovative, live-coding, development/admin environment for your 
 
 It's a place to write, test, experiment and execute code, or just a place to group useful tools and functions you want easy access to.
 
-![sketchpad-demo-compressed](https://cloud.githubusercontent.com/assets/132681/25131862/479d7360-243f-11e7-9e5f-b4b5795fc78b.gif)
+[![sketchpad-demo-compressed](https://cloud.githubusercontent.com/assets/132681/25131862/479d7360-243f-11e7-9e5f-b4b5795fc78b.gif)](http://sketchpad.davestewart.io/sketchpad)
 
 
 ## Overview
@@ -23,17 +23,17 @@ A live demo can be found here:
 
 Compared to other methods of running code, Sketchpad offers a more complete experience:
 
-&nbsp;          | Tinker | Jobs | Commands | Tests | Controllers | Sketchpad
-:---------------|:------:|:----:|:--------:|:-----:|:-----------:|:---------:
-Simple          | x      |      |          |       | x           | x
-Interactive     | x      |      | x        |       | x           | x
-Flexible        | x      | x    |          |       | x           | x
-Powerful        |        | x    | x        |       | x           | x
-Configurable    |        | x    | x        | x     | x           | x
-Automatable     |        | x    | x        | x     |             | Planned
-Deployable      |        | x    | x        |       | x           | x
-Visual          |        |      |          |       | x           | x
-User-friendly   |        |      |          |       |             | x
+&nbsp;          | Tinker | Tests | Jobs | Commands | Controllers | Sketchpad
+:---------------|:------:|:-----:|:----:|:--------:|:-----------:|:---------:
+Simple          | x      |       |      |          | x           | x
+Interactive     | x      |       |      | x        | x           | x
+Flexible        | x      |       | x    |          | x           | x
+Powerful        |        |       | x    | x        | x           | x
+Configurable    |        | x     | x    | x        | x           | x
+Automatable     |        | x     | x    | x        |             | Planned
+Deployable      |        |       | x    | x        | x           | x
+Visual          |        |       |      |          | x           | x
+User-friendly   |        |       |      |          |             | x
 
 ## Uses
 
