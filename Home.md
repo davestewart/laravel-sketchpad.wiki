@@ -19,10 +19,26 @@ A live demo can be found here:
 
 - http://sketchpad.davestewart.io/sketchpad
 
+## Comparisons
+
+Compared to other methods of running code, Sketchpad offers a wider range of options than each one alone:
+
+Feature | Tinker | Controllers | Jobs | Tests | Sketchpad
+:-------|:------:|:-----------:|:----:|:-----:|:---------:
+Interactive | x |   |   |   | x
+Visual | x | x |   |   | x
+Flexible | x | x | x |   | x
+Configurable |   | x | x | x | x
+Deployable |   | x | x |   | x
+Automatable |   |   | x | x | Planned
+
 ## Uses
+
+Because Sketchpad offers such a unique environment in which to write and run code, its uses are myriad:
 
 - Test out new coding ideas
 - Develop tools and utilities for everyday work
+- Auto-scaffold an entire site (using the "Application" setup type) 
 - Debug applications in the same environment they're running in 
 - Practice with new libraries or APIs with your existing code
 - Give new hires a place to get up to speed with the codebase
