@@ -23,7 +23,7 @@ A live demo can be found here:
 
 Compared to other methods of running code, Sketchpad offers a wider range of options than each one alone:
 
-Feature | Tinker | Controllers | Jobs | Tests | Sketchpad
+&nbsp; | Tinker | Controllers | Jobs | Tests | Sketchpad
 :-------|:------:|:-----------:|:----:|:-----:|:---------:
 Interactive | x |   |   |   | x
 Visual | x | x |   |   | x
