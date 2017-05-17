@@ -21,6 +21,8 @@ A live demo can be found here:
 
 ## Videos
 
+4-minute videos to get you up and running quickly:
+
 - Introduction: https://www.youtube.com/watch?v=dQ-OL8d5uak
 - Installation: https://www.youtube.com/watch?v=lR5f26jhTEo
 - Development: in production
