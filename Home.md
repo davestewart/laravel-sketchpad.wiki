@@ -19,6 +19,13 @@ A live demo can be found here:
 
 - http://sketchpad.davestewart.io/sketchpad
 
+## Videos
+
+- Introduction: https://www.youtube.com/watch?v=dQ-OL8d5uak
+- Installation: https://www.youtube.com/watch?v=lR5f26jhTEo
+- Development: in production
+- Standalone app: coming soon
+
 ## Comparisons
 
 Compared to other methods of running code, Sketchpad offers a more complete developer experience:
