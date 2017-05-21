@@ -20,11 +20,9 @@ You can manually edit these values to `false` to prevent [Setup](Setup) being re
 
 ## Per-user overrides
 
-If you want to override settings per user, you can set session variables which Sketchpad will merge with the above settings when it loads.
-
-To override values, include the following as required in your `AppServiceProvider::boot()`:
+If you want to override settings per user, you can set values in your `AppServiceProvider::boot()` which Sketchpad will merge with the above settings when it loads:
 
 ```php
-\Session::put('sketchpad.admin.settings', false);
-\Session::put('sketchpad.admin.setup', false);
+SketchpadServiceProvider::set('admin.settings', false);
+SketchpadServiceProvider::set('admin.setup', false);
 ```
