@@ -6,7 +6,7 @@ Sketchpad installs a permissions file to:
 
     storage/sketchpad/admin.json
 
-The contents of it are so:
+It contains the following settings:
 
 ```json
 {
