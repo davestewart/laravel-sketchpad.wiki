@@ -23,9 +23,9 @@ A live demo can be found here:
 
 4-minute videos to get you up and running quickly:
 
-- Introduction: https://www.youtube.com/watch?v=dQ-OL8d5uak
-- Installation: https://www.youtube.com/watch?v=lR5f26jhTEo
-- Development: in production
+- Introduction: https://youtu.be/dQ-OL8d5uak
+- Installation: https://youtu.be/lR5f26jhTEo
+- Development: https://youtu.be/bKSAONBKuEA
 - Standalone app: coming soon
 
 ## Comparisons
