@@ -4,15 +4,32 @@ To install the package, run the following from your site's root directory:
 composer require davestewart/sketchpad
 ```
 
-Once installed, you'll need to add a reference to the Sketchpad service provider in your app config, found at `config/app.php`.
+Once installed, you'll need to decide whether you want to run Sketchpad in every environment, or only in production.
 
-At the bottom of the entry to `providers` add the following entry:
+#### To run in development *and* production
+
+Open `config/app.php` and add the following line at the end of the `providers` section:
 
 ```
 davestewart\sketchpad\SketchpadServiceProvider::class
 ```
 
-Now, load your site and visit the top-level URL `sketchpad/`, i.e.:
+#### To run in development *only*
+
+Open `app/Providers/AppServiceProvider.php` and add the following to the `register()` method:
+
+```
+if ($this->app->environment() !== 'production') {
+    if (class_exists('\davestewart\sketchpad\SketchpadServiceProvider')) {
+        $this->app->register(\davestewart\sketchpad\SketchpadServiceProvider::class);
+    }
+}
+
+```
+
+#### When finished...
+
+...load your site and visit the top-level URL `sketchpad/`, i.e.:
 
 ```
 http://yoursite.dev/sketchpad/
