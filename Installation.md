@@ -8,15 +8,21 @@ Once installed, you'll need to decide whether you want to run Sketchpad in every
 
 #### To run in development *and* production
 
-Open `config/app.php` and add the following line at the end of the `providers` section:
+<ul>
+<li>
+<p>Open `config/app.php` and add the following line at the end of the `providers` section:</p>
 
 ```
 davestewart\sketchpad\SketchpadServiceProvider::class
 ```
+</li>
+</ul>
 
 #### To run in development *only*
 
-Open `app/Providers/AppServiceProvider.php` and add the following to the `register()` method:
+<ul>
+<li>
+<p>Open `app/Providers/AppServiceProvider.php` and add the following to the `register()` method:</p>
 
 ```
 if ($this->app->environment() !== 'production') {
@@ -24,12 +30,11 @@ if ($this->app->environment() !== 'production') {
         $this->app->register(\davestewart\sketchpad\SketchpadServiceProvider::class);
     }
 }
-
 ```
+</li>
+</ul>
 
-#### When finished...
-
-...load your site and visit the top-level URL `sketchpad/`, i.e.:
+When finished, load your site and visit the top-level URL `sketchpad/`, i.e.:
 
 ```
 http://yoursite.dev/sketchpad/
